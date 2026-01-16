@@ -1,0 +1,22 @@
+title: 地图画转换
+slots_black_glass: [0,1,2,3,4,5,6,7,8,9,11,12,13,14,15,17,18,19,20,21,22,23,24,25,26]
+confirm_slot: 10
+confirm:
+  material: gold_ingot
+  name: 确认转换
+  lore:
+    - 再此您可以把 主手 拿着的普通地图
+    - 转换为可以 跨区 使用的地图画
+    - 并记录创作者信息,防止被其他冒险家复制
+    - 转换后将直接 替换 您手中的普通地图
+    - ''
+    - 转换花费: 500 原晶
+    - ''
+    - 按住 Shift键 点击确认
+cancel_slot: 16
+cancel:
+  material: tnt
+  name: 取消转换
+  lore:
+    - ''
+    - 点击 取消 转换

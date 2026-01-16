@@ -1,0 +1,11 @@
+database:
+  host: 127.0.0.1
+  port: 3306
+  database: minimapdrawing
+  username: root
+  password: root
+  useSSL: false
+
+economy:
+  conversion-cost: 500
+  copy-cost: 50

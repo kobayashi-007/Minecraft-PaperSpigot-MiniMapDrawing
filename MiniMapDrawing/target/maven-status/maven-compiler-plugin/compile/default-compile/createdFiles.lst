@@ -1,0 +1,10 @@
+com\minimapdrawing\ItemSerializer.class
+com\minimapdrawing\MapDAO.class
+com\minimapdrawing\MapInteractListener.class
+com\minimapdrawing\InventoryClickListener.class
+com\minimapdrawing\Utils.class
+com\minimapdrawing\MapConversionGUI.class
+com\minimapdrawing\DBManager.class
+com\minimapdrawing\MapCopyGUI.class
+com\minimapdrawing\MiniMapDrawing.class
+com\minimapdrawing\MapDAO$MapRecord.class
