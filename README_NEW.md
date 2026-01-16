@@ -35,7 +35,7 @@ database:
   port: 3306
   database: minimapdrawing
   username: root
-  password: 1873226297ZYXzyx
+  password: root
   useSSL: false
 
 economy:
@@ -77,3 +77,4 @@ Vault 依赖通过反射在运行时动态加载，不需要在编译时安装�
 - 物品序列化使用 Bukkit 序列化（`BukkitObjectOutputStream`），确保服务器之间 Bukkit 版本兼容以避免反序列化问题。
 - 本插件仅保存物品数据到数据库，跨区复制依赖于每台服务器都能访问相同数据库与 Vault 经济环境。
 - Vault 是通过 Java 反射动态加载，插件启动时若 Vault 不可用会自动降级但仍然可启用（无经济功能）。
+
