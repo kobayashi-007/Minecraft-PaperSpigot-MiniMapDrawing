@@ -1,8 +1,0 @@
-name: MiniMapDrawing
-main: com.minimapdrawing.MiniMapDrawing
-version: 1.0.0
-authors: [Kobayashi and Linchangqing]
-api-version: 1.19
-depend: [Vault]
-author: auto-generated
-description: MiniMapDrawing - 跨区地图画插件
